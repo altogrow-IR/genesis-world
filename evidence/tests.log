@@ -1,0 +1,177 @@
+
+> genesis@2.0.0 test
+> vitest run --reporter verbose
+
+
+ RUN  v5.1.2 /workspace/genesis
+
+stdout | sim.test.ts > A 自然発展
+{
+  pop: 352,
+  hp: 100,
+  price: 0.5117007246668701,
+  food: 7660.862434092994,
+  deaths: 76,
+  migration: 0,
+  farmers: 88,
+  trade: 0,
+  income: 1034.3864112877507,
+  tech: 31,
+  count: 166,
+  homes: 134,
+  radius: 26,
+  relation: 30,
+  exchanges: 0
+}
+
+ ✓ sim.test.ts > A 自然発展 2550ms
+stdout | sim.test.ts > B 食料危機
+{
+  pop: 22,
+  hp: 100,
+  price: 0.6214126214992803,
+  food: 185.05886473183855,
+  deaths: 0,
+  migration: 0,
+  farmers: 7,
+  trade: 28.052909437868017,
+  income: 64.28109450014828,
+  tech: 1,
+  count: 5,
+  homes: 18,
+  radius: 9.05,
+  relation: 31.80196141500644,
+  exchanges: 0
+} {
+  pop: 5,
+  hp: 8.008,
+  price: 8,
+  food: 0,
+  deaths: 15,
+  migration: 0,
+  farmers: 4,
+  trade: 38.38746686285581,
+  income: 3.0533406870055946,
+  tech: 0,
+  count: 14,
+  homes: 18,
+  radius: 8,
+  relation: 4.437741496293768,
+  exchanges: 0
+}
+
+ ✓ sim.test.ts > B 食料危機 187ms
+stdout | sim.test.ts > C 技術による増産
+{
+  pop: 20,
+  hp: 100,
+  price: 0.6140752059939917,
+  food: 225.8281145509551,
+  deaths: 0,
+  migration: 0,
+  farmers: 8,
+  trade: 0,
+  income: 66.1209276371746,
+  tech: 0,
+  count: 3,
+  homes: 18,
+  radius: 8,
+  relation: 32.74424450374841,
+  exchanges: 0
+} {
+  pop: 20,
+  hp: 100,
+  price: 0.4542340720208443,
+  food: 275.0233957394765,
+  deaths: 0,
+  migration: 0,
+  farmers: 8,
+  trade: 0,
+  income: 69.8487715706168,
+  tech: 20,
+  count: 3,
+  homes: 19,
+  radius: 8,
+  relation: 31.425343905011673,
+  exchanges: 0
+}
+
+ ✓ sim.test.ts > C 技術による増産 132ms
+stdout | sim.test.ts > D 被災・避難・復旧
+耐久 31 100
+
+ ✓ sim.test.ts > D 被災・避難・復旧 152ms
+stdout | sim.test.ts > E 交易・外交・拡張
+{
+  pop: 219,
+  hp: 100,
+  price: 0.5296269180182825,
+  food: 2255.2753716264374,
+  deaths: 55,
+  migration: 0,
+  farmers: 54,
+  trade: 2966.9739968632925,
+  income: 347.87701828211755,
+  tech: 30,
+  count: 195,
+  homes: 133,
+  radius: 26,
+  relation: 100,
+  exchanges: 332
+}
+
+ ✓ sim.test.ts > E 交易・外交・拡張 1456ms
+ ✓ sim.test.ts > G 同じ操作で再現 251ms
+ ✓ sim.test.ts > H 保存再開・破損 682ms
+stdout | sim.test.ts > B2 局地的な欠乏と移住
+移住 5
+
+ ✓ sim.test.ts > 重複建築と神力の制限 86ms
+ ✓ sim.test.ts > B2 局地的な欠乏と移住 53ms
+ ✓ sim.test.ts > 建築発注と資材の引き落とし 92ms
+ ✓ sim.test.ts > セーブ検査で不正な参照・残高・位置を拒否 3ms
+ ✓ expansion.test.ts > 前版の保存データを読み込み、新しい世界と同じ形式で再開できる 112ms
+ ✓ expansion.test.ts > 公共調達・給与で国庫から住民へ移転し、契約がなければ支給しない 2ms
+ ✓ expansion.test.ts > 全品目の在庫差が相場に反映され、交易に仕向地が付く 1ms
+ ✓ expansion.test.ts > 雇用定員が守られ、職場の水増し登録は拒否される 32ms
+ ✓ expansion.test.ts > 灌漑は既存水面まで連続し、建物の基礎を削らない 28ms
+ ✓ expansion.test.ts > 1季の中でも日照と気温が変化し、農場の成長は豊穣で促進される 20ms
+ ✓ expansion.test.ts > チャレンジには人口以外の条件があり、旧データの条件も維持 1ms
+ ✓ expansion.test.ts > 複数人で修復したとき、完成後に余分な木材を消費しない 52ms
+stdout | expansion.test.ts > 100年チャレンジを正規の増築と資源費用で完走できる
+挑戦成功！ 挑戦成功！ ✓世界人口 354・✓増築した施設がある地域 2・✓各地域の技術数 30・✓各地域の1人あたり備蓄 17・✓友好度 95
+
+ ✓ expansion.test.ts > 100年チャレンジを正規の増築と資源費用で完走できる 2980ms
+ ✓ routes.test.ts > 交易資金は出発時に決済し、積み荷は到着時だけ入庫する 55ms
+ ✓ routes.test.ts > 道路は必要資材がある場合にのみ敷設し、同じ区間の重複支出を防ぐ 33ms
+ ✓ routes.test.ts > 街道を通る住民が長く進み、高山を避けて目的地に着く 36ms
+ ✓ routes.test.ts > 橋の破損で交易が停止し、復旧を挟んでもセーブ時点から同じ結果になる 58ms
+ ✓ routes.test.ts > 地形変化で水没した目的地への経路を破棄し、不連続な輸送記録を拒否する 28ms
+ ✓ routes.test.ts > 荷車の現在地が山になった場合も再輸送で一度だけ届ける 53ms
+ ✓ hazards.test.ts > 延焼は林に沿い、雨か防火帯で止まる 41ms
+ ✓ hazards.test.ts > 洪水は低地に伝わり、高台を越えない 24ms
+ ✓ hazards.test.ts > 噴火で溶岩は低い斜面に流れる 14ms
+ ✓ hazards.test.ts > 震源を選ぶと、被災した側の文明が避難し、離れた街は無傷 26ms
+ ✓ hazards.test.ts > 災害中の保存復元で伝播順と損害は一致、範囲外の座標は拒否 48ms
+ ✓ hazards.test.ts > 各災害の3D描画は有限な行列のインスタンスを使い、収束時に非表示 21ms
+ ✓ research.test.ts > 先行研究の枝を選ぶと途中経過を残して前提から着手する 4ms
+ ✓ research.test.ts > 材料が足りないと発見だけ保留し、消費は一度限り 1ms
+ ✓ research.test.ts > 建築条件は対応する技術の有無で決まり、研究はゲーム内の効率に反映 1ms
+ ✓ research.test.ts > 技術交流は相手が先行する分野で加速し、戦争中は停止する 1ms
+ ✓ research.test.ts > 最終技術までの到達性、進化の順序と破損検出 9ms
+ ✓ research.test.ts > 旧版で発見済みの連続する技術をすべて復元 1ms
+ ✓ politics.test.ts > 領土は最寄りの存続中の首都に帰属 3ms
+ ✓ politics.test.ts > 技術と政体に応じた季節課税・外交・学問の補正 2ms
+ ✓ politics.test.ts > 交易と学校が文化の重みに影響 1ms
+ ✓ politics.test.ts > 使節の贈与と再派遣制限 1ms
+ ✓ politics.test.ts > 協議中断・自動連邦化・財政移転・解散 2ms
+ ✓ politics.test.ts > 独立維持と明示的な統合、破損時の拒否 2ms
+
+ Test Files  6 passed (6)
+      Tests  44 passed (44)
+   Start at  08:03:54
+   Duration  10.62s (tests 97%, import 2%, worker 1%, transform 1%)
+
+    Isolate  6 workers spawned · ~145ms startup each (spawn + environment, per file)
+             at least ~723ms faster with isolate: false — reuses workers across files instead of one per file
+

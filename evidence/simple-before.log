@@ -1,0 +1,31 @@
+
+> genesis@2.0.0 e2e
+> node check.mjs
+
+1440x900 {
+  frames: 68,
+  callbacks: 73,
+  ms: 5028,
+  fps: 13.52,
+  pixels: [ 758, 474 ]
+}
+神の力 OK
+保存と再開 食料
+232 食料
+217
+100倍速後 33 年　冬
+390x844 paused {
+  frames: 130,
+  callbacks: 201,
+  ms: 5109,
+  fps: 25.45,
+  pixels: [ 327, 708 ]
+}
+390x844 x1 {
+  frames: 118,
+  callbacks: 170,
+  ms: 5031,
+  fps: 23.45,
+  pixels: [ 327, 708 ]
+}
+challenge OK []

@@ -1,0 +1,37 @@
+
+> genesis@1.0.0 e2e
+> node check.mjs
+
+1440x900 { frames: 4, duration: 5610.4999999970205, fps: 0.7129489350329069 }
+神の力 OK
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for locator('[title="停止"]').first()[22m
+[2m    - locator resolved to <button class="" title="停止">…</button>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+[2m    - element is visible, enabled and stable[22m
+[2m    - scrolling into view if needed[22m
+[2m    - done scrolling[22m
+[2m    - performing click action[22m
+
+    at click (/workspace/genesis/check.mjs:17:36)
+    at /workspace/genesis/check.mjs:70:9 {
+  log: [
+    `  - waiting for locator('[title="停止"]').first()`,
+    '    - locator resolved to <button class="" title="停止">…</button>',
+    '  - attempting click action',
+    '    - waiting for element to be visible, enabled and stable',
+    '    - element is visible, enabled and stable',
+    '    - scrolling into view if needed',
+    '    - done scrolling',
+    '    - performing click action'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.3

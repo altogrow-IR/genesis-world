@@ -1,0 +1,12 @@
+{"seed":"Eden","scenario":"shortfall","changed":false,"years":2,"population":22,"health":100,"deaths":0,"migrants":0,"farmers":7,"price":0.62,"food":185.06,"trade":28.05,"arrivals":6,"tech":1,"pay":502.95}
+{"seed":"Eden","scenario":"shortfall","changed":true,"years":2,"population":0,"health":null,"deaths":20,"migrants":0,"farmers":0,"price":8,"food":0,"trade":1.92,"arrivals":3,"tech":0,"pay":198.63}
+{"seed":"Eden","scenario":"discovery","changed":false,"years":10,"population":37,"health":100,"deaths":0,"migrants":0,"farmers":10,"price":0.67,"food":251.29,"trade":164.54,"arrivals":37,"tech":5,"pay":2328.16}
+{"seed":"Eden","scenario":"discovery","changed":true,"years":10,"population":41,"health":100,"deaths":0,"migrants":0,"farmers":11,"price":0.57,"food":418.23,"trade":230.44,"arrivals":38,"tech":21,"pay":2810.6}
+{"seed":"Sea","scenario":"shortfall","changed":false,"years":2,"population":27,"health":100,"deaths":0,"migrants":0,"farmers":10,"price":0.61,"food":224.42,"trade":17.48,"arrivals":6,"tech":0,"pay":436.95}
+{"seed":"Sea","scenario":"shortfall","changed":true,"years":2,"population":0,"health":null,"deaths":21,"migrants":0,"farmers":0,"price":8,"food":0,"trade":4.68,"arrivals":5,"tech":0,"pay":167.98}
+{"seed":"Sea","scenario":"discovery","changed":false,"years":10,"population":46,"health":100,"deaths":0,"migrants":0,"farmers":13,"price":0.69,"food":358.67,"trade":150.71,"arrivals":36,"tech":4,"pay":1966.62}
+{"seed":"Sea","scenario":"discovery","changed":true,"years":10,"population":37,"health":100,"deaths":0,"migrants":0,"farmers":10,"price":0.6,"food":389.82,"trade":202.16,"arrivals":38,"tech":21,"pay":2527.31}
+{"seed":"Sky","scenario":"shortfall","changed":false,"years":2,"population":22,"health":100,"deaths":0,"migrants":0,"farmers":8,"price":0.68,"food":181.13,"trade":21.06,"arrivals":6,"tech":0,"pay":405.47}
+{"seed":"Sky","scenario":"shortfall","changed":true,"years":2,"population":0,"health":null,"deaths":20,"migrants":0,"farmers":0,"price":8,"food":0,"trade":2.61,"arrivals":4,"tech":0,"pay":170.68}
+{"seed":"Sky","scenario":"discovery","changed":false,"years":10,"population":36,"health":100,"deaths":0,"migrants":0,"farmers":10,"price":0.65,"food":291.65,"trade":179.18,"arrivals":38,"tech":4,"pay":1957.39}
+{"seed":"Sky","scenario":"discovery","changed":true,"years":10,"population":44,"health":100,"deaths":0,"migrants":0,"farmers":13,"price":0.62,"food":398.95,"trade":218.32,"arrivals":38,"tech":21,"pay":2455.89}

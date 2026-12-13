@@ -1,0 +1,8 @@
+node_modules
+dist
+*.sav
+!fixtures/legacy.sav
+
+!examples/lineage.sav
+evidence/v1/
+evidence/baseline.log

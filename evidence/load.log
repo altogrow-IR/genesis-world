@@ -1,0 +1,6 @@
+
+> genesis@1.0.0 sim
+> node --import tsx run.ts mass 5 1000 2 1 500
+
+{"seed":"mass","years":0,"pop":[500,500],"houses":500,"tech":[0,0],"bank":[44000,44000],"trade":0,"exchanges":0,"federal":false,"routes":0,"bridges":0,"paths":0,"cashTotal":100000,"radius":8,"events":2,"deaths":0,"migrants":0,"births":0,"food":[6000,6000],"money":100000,"ms":0,"msPerTick":0,"saveBytes":383039,"roundtripMs":57.7,"heapMB":14,"peakSampleMB":0}
+{"seed":"mass","years":5,"pop":[698,704],"houses":519,"tech":[7,7],"bank":[45555,47314],"trade":1060,"exchanges":0,"federal":false,"routes":16,"bridges":2,"paths":8021,"cashTotal":100000,"radius":26,"events":41,"deaths":0,"migrants":0,"births":402,"food":[9127,9361],"money":100000,"ms":3071.37,"msPerTick":25.5947,"saveBytes":1039135,"roundtripMs":133.1,"heapMB":35,"peakSampleMB":31}
